@@ -1,0 +1,81 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.auth-card {
+  background-color: #ffffff;
+  padding: 50px 35px;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+}
+
+.auth-card h2 {
+  margin-bottom: 30px;
+  color: #1a1a1a;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.auth-card form input {
+  width: 90%;
+  padding: 14px 16px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: border 0.3s ease;
+}
+
+.auth-card form input:focus {
+  outline: none;
+  border: 2px solid #1e90ff;
+}
+
+.auth-card form button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: #1e90ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.auth-card form button:hover {
+  background: #0f78d1;
+  transform: translateY(-2px);
+}
+
+.auth-card .link {
+  margin-top: 18px;
+  display: block;
+  color: #1e90ff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.auth-card .link:hover {
+  text-decoration: underline;
+  color: #0f78d1;
+}
